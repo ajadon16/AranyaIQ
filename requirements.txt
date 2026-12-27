@@ -1,0 +1,9 @@
+streamlit>=1.39,<2.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scikit-learn>=1.5,<2.0
+plotly>=5.24,<7.0
+folium>=0.18,<1.0
+streamlit-folium>=0.24,<1.0
+fastapi>=0.115,<1.0
+uvicorn>=0.32,<1.0
